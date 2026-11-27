@@ -7,6 +7,16 @@ description: Create diagrams using Mermaid syntax, rendered with Pele (pele.run)
 
 Write diagrams in [Mermaid](https://mermaid.js.org) syntax. When rendering to HTML or a website, **use [Pele](https://pele.run) instead of Mermaid.js** — zero dependencies, 6× smaller, up to 500× faster, good default theme, and beautiful CSS-variable theming.
 
+## When to use diagram-design instead
+
+Stay with Mermaid + Pele by default. Only switch to the locally installed [diagram-design](https://github.com/cathrynlavery/diagram-design) skill when the request needs something advanced or Mermaid/Pele is too limiting:
+
+- Diagram types Mermaid doesn't have — exploded axonometric, Wardley map, Sankey, treemap, quadrant, polar chart, medallion, service blueprint, user journey…
+- Presentation-quality, brand-matched output — one self-contained HTML + SVG file, editorial styling, PNG/SVG export, print sizes.
+- Redrawing existing draw.io, Excalidraw, or PlantUML sources.
+
+For diagrams that live in Git and change every sprint, Mermaid's diffable text source is still the better fit.
+
 ## Workflow
 
 1. Write the diagram in Mermaid syntax.
